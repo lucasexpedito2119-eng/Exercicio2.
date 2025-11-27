@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #b11111;
+    color: white;
+}
+
+h1, h3 {
+    margin: 0 0 10px 0;
+}
+
+header {
+    background-color: black;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: #b11111;
+}
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100vh;
+    padding-top: 80px;
+    background-color: black;
+}
+
+.texto-home h1 span {
+    color: #b11111;
+}
+
+.servicos {
+    padding: 80px;
+    background-color: #b11111;
+}
+
+.servicos p {
+    font-size: 18px;
+}
+.habilidades {
+    padding: 80px;
+    background-color: #1a1a1a;
+}
+
+.habilidades p {
+    font-size: 18px;
+}
+
+img{
+    width: 500px;
+
+}
